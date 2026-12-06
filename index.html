@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catalogue anime et cinéma à explorer, avec liens vers les options de visionnage légales.">
+  <meta name="theme-color" content="#090910">
+  <title>OTAKU / STATION — Catalogue public</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell bar">
+      <a class="brand" href="#top"><span class="brand-mark">✦</span><span>OTAKU <b>/ STATION</b></span></a>
+      <nav class="nav" aria-label="Explorer">
+        <button class="active" data-filter="all" type="button">Tout</button>
+        <button data-filter="anime" type="button">Animés</button>
+        <button data-filter="films" type="button">Films</button><button data-filter="tracks" type="button">Musique</button><button data-filter="tracks" type="button">Musique</button>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero">
+      <div>
+        <p class="kicker"><span class="signal"></span>Catalogue public</p>
+        <h1>Choisis ton prochain<br><span class="shine">univers.</span></h1>
+        <p class="lead">Explore les séries et les films de la collection. Les cartes utilisent des visuels graphiques originaux; les œuvres elles-mêmes restent chez leurs ayants droit.</p>
+        <a class="btn" href="#collection">Explorer le catalogue ↓</a>
+      </div>
+      <div class="hero-art public-hero-art" aria-hidden="true">
+        <div class="abstract-orb"><span>OS</span></div>
+        <div class="hero-label"><b>ANIME · CINÉMA</b><br>À découvrir légalement</div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="stats">
+        <div class="stat"><strong id="animeCount">—</strong><span>séries cataloguées</span></div>
+        <div class="stat"><strong id="filmCount">—</strong><span>films catalogués</span></div>
+        <div class="stat"><strong id="trackCount">—</strong><span>titres musicaux catalogués</span></div>
+      </div>
+    </section>
+    <section id="collection" class="section">
+      <div class="section-head">
+        <div><p class="kicker">Le catalogue</p><h2 id="sectionTitle">Toutes les œuvres</h2></div>
+        <span id="resultCount" class="count"></span>
+      </div>
+      <div class="library">
+        <div class="controls">
+          <label class="sr-only" for="search">Rechercher</label>
+          <input class="field search" id="search" type="search" placeholder="Rechercher un titre ou un épisode…">
+        </div>
+        <div id="grid" class="grid"></div>
+        <p id="empty" class="empty" hidden>Aucun résultat.</p>
+        <div class="more"><button id="loadMore" type="button" hidden>Afficher plus</button></div>
+      </div>
+    </section>
+    <p class="public-note">Cette version n’héberge aucun film, épisode, morceau, affiche ou logo officiel. Les disponibilités dépendent du pays et des services.</p>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><span>OTAKU / STATION · Catalogue public</span><a href="https://www.justwatch.com/" target="_blank" rel="noopener">Rechercher une option légale ↗</a></div></footer>
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <section class="modal-box">
+      <button id="close" class="close" type="button" aria-label="Fermer">×</button>
+      <h2 id="modalTitle"></h2><p id="modalSub" class="sub"></p><div id="modalContent"></div>
+    </section>
+  </div>
+</body>
+</html>
+
+
